@@ -179,8 +179,7 @@ void Controller::deleteEnemy(Enemy *enemy)
         enemyList.removeAt(index);
         //this deletes the place inside list of the instance
         emit enemyChanged();
-        qInfo()<<"enemy Destroyed";
-        //Debuging message
+        qInfo()<<"Enemy Destroyed";
     }
 }
 

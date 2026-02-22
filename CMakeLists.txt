@@ -8,11 +8,11 @@ set(CMAKE_PREFIX_PATH "C:/Qt/6.10.2/msvc2022_64")
 find_package(Qt6 REQUIRED COMPONENTS Core Gui Qml Quick)
 
 qt_standard_project_setup()
-qt6_add_resources(RESOURCES "assts/assets.qrc")
+qt6_add_resources(ADD_RESOURCES "assets/assets.qrc")
 
 qt_add_executable(FireShip
     main.cpp
-    ${RESOURCES}
+    ${ADD_RESOURCES}
 )
 
 qt_add_qml_module(FireShip

@@ -2,10 +2,10 @@ import QtQuick
 import QtQuick.Layouts
 
 Window {
-    width: 1512 //
+    width: 1512
     height: 982
     visible: true
-    title: qsTr("Hello World")
+    title: qsTr("FireShot")
 
     FontLoader
     {
