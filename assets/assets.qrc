@@ -1,4 +1,4 @@
-<RCC>
+<RCC version="1.0">
     <qresource prefix="/enemy">
         <file>enemy1.png</file>
         <file>enemy2.png</file>

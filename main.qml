@@ -156,18 +156,13 @@ Window {
             width: 85
             height: 85
             color: "Transparent"
-            x: control.x //50
+            x: control.x
             y: control.y
             focus: true
 
             Image {
                 id: rocket
                 source: "qrc:/player/rocket.png"
-                onStatusChanged: {
-                        console.log("Status:", status)  // 0=Null, 1=Ready, 2=Loading, 3=Error, 4=Error (network)
-                        console.log("Progress:", progress)  // 0-1 if loading
-                        console.log("Source:", source.toString())
-                    }
                 width: 55
                 height: 55
                 anchors.horizontalCenter: parent.horizontalCenter
